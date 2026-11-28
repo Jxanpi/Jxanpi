@@ -177,6 +177,5 @@ downloads the results, with content-hash caching.
 
 <p align="center">
   <a href="https://jeanpi-ramirez.vercel.app/en/"><img src="https://img.shields.io/badge/Portfolio-e6a94c?style=for-the-badge&logo=astro&logoColor=0d0b0a" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/dev-jeanpi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:devjeanpi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
