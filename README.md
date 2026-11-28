@@ -169,13 +169,3 @@ downloads the results, with content-hash caching.
     </td>
   </tr>
 </table>
-
-<br>
-
-<!-- CONTACT -->
-## 📬 Contact
-
-<p align="center">
-  <a href="https://jeanpi-ramirez.vercel.app/en/"><img src="https://img.shields.io/badge/Portfolio-e6a94c?style=for-the-badge&logo=astro&logoColor=0d0b0a" alt="Portfolio" /></a>
-  <a href="mailto:devjeanpi@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
