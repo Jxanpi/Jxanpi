@@ -1,12 +1,12 @@
 <!-- ────────────────────────────────────────────────────────────────
-     Perfil de GitHub de Jean Pierre Ramírez  ·  github.com/JeanpiDev
-     Este archivo es el README del repo especial JeanpiDev/JeanpiDev.
+     Perfil de GitHub de Jean Pierre  ·  github.com/Jxanpi
+     Este archivo es el README del repo especial Jxanpi/Jxanpi.
      Marca "Editorial Terminal": espresso + crema + ámbar (#e6a94c).
      Mantener coherente con el portafolio (jeanpi-ramirez.vercel.app).
 ──────────────────────────────────────────────────────────────── -->
 
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:d98b2b,100:e6a94c&fontColor=0d0b0a&text=Jean%20Pierre%20Ram%C3%ADrez&desc=Software%20Engineer%20%C2%B7%20AI-driven%20web%20development&fontSize=42&fontAlignY=40&descSize=17&descAlignY=62&animation=fadeIn" alt="Jean Pierre Ramírez — Software Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:d98b2b,100:e6a94c&fontColor=0d0b0a&text=Jean%20Pierre&desc=Software%20Engineer%20%C2%B7%20AI-driven%20web%20development&fontSize=42&fontAlignY=40&descSize=17&descAlignY=62&animation=fadeIn" alt="Jean Pierre — Software Engineer" />
 
 <!-- INTRO / TERMINAL -->
 ```bash
@@ -68,7 +68,7 @@ e-signature with webhooks and PDF generation with jsreport.
 
 <br>
 
-**🔒 [local-ai-gateway](https://github.com/JeanpiDev/local-ai-gateway)**
+**🔒 [local-ai-gateway](https://github.com/Jxanpi/local-ai-gateway)**
 
 Self-hosted local AI (Ollama + Open WebUI) behind an OpenAI-compatible API gateway: per-user API keys,
 **layered prompt-injection defense** (heuristics, llm-guard, Prompt Guard 2 and an output guard) and
@@ -81,7 +81,7 @@ concurrency control that returns `429` under load — so sensitive data never le
 
 <br>
 
-**🧱 [Clean Architecture inventory + RAG agent](https://github.com/JeanpiDev/clean-architecture-inventory-rag)**
+**🧱 [Clean Architecture inventory + RAG agent](https://github.com/Jxanpi/clean-architecture-inventory-rag)**
 
 Full-stack app for companies, products and inventory built with **Clean Architecture** (pure domain packaged
 with Poetry), FastAPI microservices for PDF/email and AI, a **RAG agent** with pgvector + LangChain + Claude,
@@ -96,7 +96,7 @@ JWT roles, Argon2 and a hash-chain audit log. Lighthouse 99/98/96/100 and a pass
 
 <br>
 
-**🎙️ [sonix-transcription-bot](https://github.com/JeanpiDev/sonix-transcription-bot)**
+**🎙️ [sonix-transcription-bot](https://github.com/Jxanpi/sonix-transcription-bot)**
 
 Selenium + FastAPI bot that bulk-uploads audio/video to Sonix.ai, polls transcription status and
 downloads the results, with content-hash caching.
@@ -162,10 +162,10 @@ downloads the results, with content-hash caching.
 <table>
   <tr>
     <td width="50%">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=JeanpiDev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0b0a&title_color=e6a94c&icon_color=e6a94c&text_color=f2ece2" alt="GitHub stats" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Jxanpi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d0b0a&title_color=e6a94c&icon_color=e6a94c&text_color=f2ece2" alt="GitHub stats" />
     </td>
     <td width="50%">
-      <img width="100%" src="https://streak-stats.demolab.com/?user=JeanpiDev&hide_border=true&background=0d0b0a&stroke=e6a94c&ring=e6a94c&fire=e6a94c&currStreakLabel=e6a94c&sideLabels=f2ece2&currStreakNum=f2ece2&sideNums=f2ece2&dates=a89d8e" alt="GitHub streak" />
+      <img width="100%" src="https://streak-stats.demolab.com/?user=Jxanpi&hide_border=true&background=0d0b0a&stroke=e6a94c&ring=e6a94c&fire=e6a94c&currStreakLabel=e6a94c&sideLabels=f2ece2&currStreakNum=f2ece2&sideNums=f2ece2&dates=a89d8e" alt="GitHub streak" />
     </td>
   </tr>
 </table>
